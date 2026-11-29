@@ -10,3 +10,4 @@
 skills/illustration-tools/tests/fixtures/** text eol=lf
 skills/illustration-tools/skills/illustrate/scripts/*.txt text eol=lf
 skills/illustration-tools/skills/illustrate/scripts/*.cjs text eol=lf
+graphify-out/graph.json merge=graphify
