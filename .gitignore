@@ -1,4 +1,5 @@
 # build artifacts
+/graphify-out/
 *.zip
 dist/
 node_modules/
